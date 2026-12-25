@@ -4,7 +4,7 @@ from typing import TypedDict, Annotated, Optional, Literal
 
 load_dotenv()
 
-model = ChatOpenAI()
+model = ChatOpenAI(model="gpt-4.1-mini", temperature=0)
 
 # schema
 class Review(TypedDict):
@@ -34,4 +34,5 @@ S-Pen support is unique and useful
 Review by Ashmin Singh
 """)
 
+print(result)
 print(result['name'])

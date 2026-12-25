@@ -5,7 +5,7 @@ from pydantic import BaseModel, Field
 
 load_dotenv()
 
-model = ChatOpenAI()
+model = ChatOpenAI(model="gpt-4.1-mini", temperature=0)
 
 # schema
 json_schema = {
