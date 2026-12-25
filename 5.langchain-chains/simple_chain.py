@@ -10,7 +10,7 @@ prompt = PromptTemplate(
     input_variables=['topic']
 )
 
-model = ChatOpenAI()
+model = ChatOpenAI(model="gpt-4.1-mini", temperature=0)
 
 parser = StrOutputParser()
 

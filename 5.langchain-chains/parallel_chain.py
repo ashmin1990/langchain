@@ -7,7 +7,7 @@ from langchain_core.output_parsers import StrOutputParser
 
 load_dotenv()
 
-model1 = ChatOpenAI()
+model1 = ChatOpenAI(model="gpt-4.1-mini", temperature=0)
 
 llm = HuggingFaceEndpoint(
     repo_id="meta-llama/Llama-3.1-8B-Instruct",
