@@ -19,7 +19,7 @@ embedding_model = OpenAIEmbeddings()
 # Step 3: Create Chroma vector store in memory
 vectorstore = Chroma.from_documents(
     documents=documents,
-    persist_directory="langchain-vectorDB/chroma_db",
+    persist_directory="9.langchain-vectorDB/chroma_db",
     embedding=embedding_model,
     collection_name="my_collection"
 )

@@ -28,7 +28,7 @@ embedding_model = OpenAIEmbeddings()
 # Create Chroma vector store
 vectorstore = Chroma.from_documents(
     documents=all_docs,
-    persist_directory="langchain-vectorDB/chroma_db",
+    persist_directory="9.langchain-vectorDB/chroma_db",
     embedding=embedding_model,
     collection_name="mqr_collection")
 
@@ -37,7 +37,7 @@ similarity_retriever = vectorstore.as_retriever(search_type="similarity", search
 
 multiquery_retriever = MultiQueryRetriever.from_llm(
     retriever=vectorstore.as_retriever(search_kwargs={"k": 5}),
-    llm=ChatOpenAI(model="gpt-3.5-turbo")
+    llm=ChatOpenAI(model='gpt-4o-mini')
 )
 
 # Query

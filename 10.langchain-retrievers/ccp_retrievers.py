@@ -41,14 +41,14 @@ embedding_model = OpenAIEmbeddings()
 # Create Chroma vector store
 vectorstore = Chroma.from_documents(
     documents=docs,
-    persist_directory="10.langchain-vectorDB/chroma_db",
+    persist_directory="9.langchain-vectorDB/chroma_db",
     embedding=embedding_model,
     collection_name="ccp_collection")
 
 base_retriever = vectorstore.as_retriever(search_kwargs={"k": 5})
 
 # Set up the compressor using an LLM
-llm = ChatOpenAI(model="gpt-3.5-turbo")
+llm = ChatOpenAI(model='gpt-4o-mini')
 compressor = LLMChainExtractor.from_llm(llm)
 
 # Create the contextual compression retriever
