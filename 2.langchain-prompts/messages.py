@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-model = ChatOpenAI()
+model = ChatOpenAI(model='gpt-4o-mini')
 
 messages=[
     SystemMessage(content='You are a helpful assistant'),
