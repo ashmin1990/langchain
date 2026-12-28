@@ -16,7 +16,7 @@ prompt2 = PromptTemplate(
     input_variables=['topic']
 )
 
-model = ChatOpenAI()
+model = ChatOpenAI(model='gpt-4o-mini')
 
 parser = StrOutputParser()
 
