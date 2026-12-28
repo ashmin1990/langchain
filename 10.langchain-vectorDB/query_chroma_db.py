@@ -6,7 +6,7 @@ load_dotenv()
 
 # Initialize the vector store with the existing DB
 vectorstore1 = Chroma(
-    persist_directory="langchain-vectorDB/chroma_db",
+    persist_directory="10.langchain-vectorDB/chroma_db",
     embedding_function=OpenAIEmbeddings(),
     collection_name="sample"
 )
@@ -22,7 +22,7 @@ for i, doc in enumerate(results1):
 
 # Initialize the vector store with the existing DB
 vectorstore2 = Chroma(
-    persist_directory="langchain-vectorDB/chroma_db",
+    persist_directory="10.langchain-vectorDB/chroma_db",
     embedding_function=OpenAIEmbeddings(),
     collection_name="my_collection"
 )
