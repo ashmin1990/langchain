@@ -41,7 +41,7 @@ embedding_model = OpenAIEmbeddings()
 # Create Chroma vector store
 vectorstore = Chroma.from_documents(
     documents=docs,
-    persist_directory="langchain-vectorDB/chroma_db",
+    persist_directory="10.langchain-vectorDB/chroma_db",
     embedding=embedding_model,
     collection_name="ccp_collection")
 
